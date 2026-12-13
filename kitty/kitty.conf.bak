@@ -1,7 +1,7 @@
 # vim:fileencoding=utf-8:foldmethod=marker
 
 # BEGIN_KITTY_FONTS
-font_family      family="Google Sans Code"
+font_family      family='Iosevka Term' postscript_name=Iosevka-Term
 bold_font        auto
 italic_font      auto
 bold_italic_font auto
@@ -27,7 +27,7 @@ bold_italic_font auto
 #: <https://sw.kovidgoyal.net/kitty/kittens/choose-fonts/#font-spec-
 #: syntax>.
 
-# font_size 11.0
+font_size 10.0
 
 #: Font size (in pts).
 
@@ -296,7 +296,7 @@ bold_italic_font auto
 #: so if you want to override it, place your value after the lines
 #: where the theme file is included.
 
-# cursor_shape block
+cursor_shape underline
 
 #: The cursor shape can be one of block, beam, underline. Note that
 #: when reloading the config this will be changed only if the cursor
@@ -346,7 +346,7 @@ bold_italic_font auto
 #: setting also controls blinking text, which blinks in exact rhythm
 #: with the cursor.
 
-# cursor_trail 0
+cursor_trail 200
 
 #: Set this to a value larger than zero to enable a "cursor trail"
 #: animation. This is an animation that shows a "trail" following the
@@ -362,7 +362,7 @@ bold_italic_font auto
 #: cursor_trail_start_threshold to control when a cursor trail is
 #: started.
 
-# cursor_trail_decay 0.1 0.4
+cursor_trail_decay 0.1 0.4
 
 #: Controls the decay times for the cursor trail effect when the
 #: cursor_trail is enabled. This option accepts two positive float
@@ -374,7 +374,7 @@ bold_italic_font auto
 #: trail. Adjust these values to control how quickly the cursor trail
 #: fades away.
 
-# cursor_trail_start_threshold 2
+cursor_trail_start_threshold 2
 
 #: Set the distance threshold for starting the cursor trail. This
 #: option accepts a positive integer value that represents the minimum
@@ -395,7 +395,7 @@ bold_italic_font auto
 
 #: Scrollback {{{
 
-# scrollback_lines 2000
+scrollback_lines 5000
 
 #: Number of lines of history to keep in memory for scrolling back.
 #: Memory is allocated on demand. Negative numbers are (effectively)
@@ -533,7 +533,7 @@ bold_italic_font auto
 #: <https://github.com/mikesmithgh/kitty-scrollback.nvim> you can use
 #: with more features that works with older neovim as well.
 
-# scrollback_pager_history_size 0
+scrollback_pager_history_size 10
 
 #: Separate scrollback history size (in MB), used only for browsing
 #: the scrollback buffer with pager. This separate buffer is not
@@ -1135,9 +1135,9 @@ bold_italic_font auto
 
 #: Window layout {{{
 
-# remember_window_size  yes
-# initial_window_width  640
-# initial_window_height 400
+remember_window_size  yes
+initial_window_width  400
+initial_window_height 400
 
 #: If enabled, the OS Window size will be remembered so that new
 #: instances of kitty will have the same size as the previous
@@ -1214,7 +1214,7 @@ bold_italic_font auto
 #: set the vertical and horizontal sides. Three values set top,
 #: horizontal and bottom. Four values set top, right, bottom and left.
 
-# window_padding_width 0
+window_padding_width 12
 
 #: The window padding (in pts) (blank area between the text and the
 #: window border). A single value sets all four sides. Two values set
@@ -1268,7 +1268,7 @@ bold_italic_font auto
 #: Window focus and this feature to indicate which kitty window is
 #: active insidethe OS Window.
 
-# hide_window_decorations no
+hide_window_decorations no
 
 #: Hide the window decorations (title-bar and window borders) with
 #: yes. On macOS, titlebar-only and titlebar-and-corners can be used
@@ -1651,7 +1651,7 @@ bold_italic_font auto
 
 #: The foreground and background colors.
 
-# background_opacity 1.0
+background_opacity 0.95
 
 #: The opacity of the terminal background color. A number between zero
 #: and one, where one is opaque and zero is fully transparent. This
@@ -1899,7 +1899,7 @@ bold_italic_font auto
 
 #: Advanced {{{
 
-# shell .
+shell /usr/bin/zsh
 
 #: The shell program to execute. The default value of . means to use
 #: the value of of the SHELL environment variable or if unset,
@@ -3269,3 +3269,9 @@ bold_italic_font auto
 #: }}}
 
 #: }}}
+
+
+# BEGIN_KITTY_THEME
+# Base2Tone Sea Dark
+include current-theme.conf
+# END_KITTY_THEME
